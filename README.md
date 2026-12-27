@@ -80,8 +80,8 @@ Get the archive for your system from the [latest release](../../releases/latest)
 |---|---|---|
 | Windows 10 and 11, x64 | `windows-x64.zip` | Unzip, run `notepad+2.exe` |
 | Linux x64, glibc 2.39+ (Ubuntu 24.04 or newer) | `linux-x64.tar.gz` | Extract, run `./notepad+2/notepad+2` |
-| macOS, Apple silicon | `macos-arm64.zip` | Unzip, move the app to Applications |
-| macOS, Intel | `macos-x64.zip` | Unzip, move the app to Applications |
+| macOS 15 or newer, Apple silicon | `macos-arm64.zip` | Unzip, move the app to Applications |
+| macOS 15 or newer, Intel | `macos-x64.zip` | Unzip, move the app to Applications |
 
 The builds are not code-signed. On Windows, choose **More info > Run anyway** if SmartScreen
 appears. On macOS, try to open the app once, then allow it under

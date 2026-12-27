@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+lsp/node_modules/
+dist/
+_work/

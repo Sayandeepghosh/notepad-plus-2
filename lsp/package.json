@@ -1,0 +1,9 @@
+{
+  "name": "notepadplus2-language-servers",
+  "private": true,
+  "description": "Language servers bundled with notepad+2",
+  "dependencies": {
+    "typescript": "7.1.2",
+    "vscode-langservers-extracted": "4.10.0"
+  }
+}
